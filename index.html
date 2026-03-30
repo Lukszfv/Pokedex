@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="imagens/favicon pokedex.png" type="image/x-icon">
+    <link rel="stylesheet" href="style/style.css">
+    <title>Pokedex</title>
+</head>
+<body>
+    <main>
+        <div class="pokemon_display">
+        <img src="#" alt="pokemon" class="pokemon__image">
+        </div>
+        <h1 class="pokemon__data">
+            <span class="pokemon__number"></span> -
+            <span class="pokemon__name"></span>
+        </h1>
+
+        <form class="form">
+            <input type="search" class="search__input" placeholder="Digite o nome ou número do Pokémon" required id="searchInput">
+        </form>
+
+        <div class="buttons">
+            <button class="button__previous" id="previousButton">&lt; Anterior</button>
+            <button class="button__next" id="nextButton">Próximo &gt;</button>
+        </div>
+
+        <img src="imagens/pokedex-removebg-preview.png" alt="pokedex" class="pokedex">
+
+        <div class="pokemon__stats">
+            <h2>Status Base:</h2>
+            <p>HP: <span class="stat__hp">--</span></p>
+            <p>Ataque: <span class="stat__attack">--</span></p>
+            <p>Defesa: <span class="stat__defense">--</span></p>
+            <p>Esp. Ataque: <span class="stat__special_attack">--</span></p>
+            <p>Esp. Defesa: <span class="stat__special_defense">--</span></p>
+            <p>Velocidade: <span class="stat__speed">--</span></p>
+        </div>
+    </main>
+
+    <footer>
+        <p>criado por Lukas</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
